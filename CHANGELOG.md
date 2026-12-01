@@ -11,6 +11,8 @@ loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   against a supply, 0 to 20 V: ranges, overload, integration time, buffer, statistics,
   restore; the error queue stayed empty. Current, AC, resistance and frequency are not yet
   checked on hardware.
+- `tests/test_dependency_licenses.py` with `licenses/dependencies.toml`: fails on a
+  dependency whose license is not reviewed, has changed, or limits use.
 - `RohdeSchwarz_RTB2000.fft.set_range`: repeats span and centre until the range reads back,
   then sets the RBW ratio (RTB-13).
 - `tools/api_sweep.py`: runs a driver's reads and write-backs against a real instrument.

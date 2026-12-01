@@ -1,0 +1,135 @@
+# Reviewed licenses of every distribution this package installs, at runtime and with the
+# extras named in `checked_extras`. tests/test_dependency_licenses.py reads this file.
+#
+# The bar: any use, commercial work included, must be free. Copyleft licenses (LGPL, GPL,
+# MPL) pass. A license that limits use itself (non-commercial, evaluation only) fails.
+#
+# Each entry was read from the upstream project at `audited_version`, on Windows x86-64
+# wheels, on 2026-12-01. `declared` is the license the installed metadata states; the test
+# fails when it changes, when a distribution is not listed here, or when one listed under
+# [restricted] is installed. A new version with the same declared license passes, so a
+# component newly bundled inside a known wheel is not caught by this test.
+
+package = "drivers"
+checked_extras = []
+
+[restricted.casadi]
+reason = "The wheel ships METIS 4.0.3 (libcoinmetis-2.dll), whose license allows commercial use only for evaluation."
+evidence = "https://github.com/casadi/casadi/blob/3.8.1/misc/metis-external/metis-4.0/LICENSE (shipped as casadi/include/licenses/metis-external/metis-4.0/LICENSE)"
+
+[restricted.cadquery]
+reason = "`import cadquery` loads casadi (see casadi)."
+evidence = "https://github.com/CadQuery/cadquery/blob/v2.8.0/cadquery/occ_impl/solver.py#L17"
+
+[reviewed."contourpy"]
+declared = "BSD-3-Clause"
+license = "BSD-3-Clause"
+audited_version = "1.4.0"
+evidence = "https://github.com/contourpy/contourpy"
+source = "license file in the contourpy 1.4.0 wheel"
+
+[reviewed."cycler"]
+declared = "License :: OSI Approved :: BSD License"
+license = "BSD-3-Clause"
+audited_version = "0.12.1"
+evidence = "https://github.com/matplotlib/cycler"
+source = "license file in the cycler 0.12.1 wheel"
+
+[reviewed."fonttools"]
+declared = "MIT"
+license = "MIT"
+audited_version = "4.68.0"
+evidence = "https://github.com/fonttools/fonttools"
+source = "license file in the fonttools 4.68.0 wheel"
+
+[reviewed."kiwisolver"]
+declared = "License :: OSI Approved :: BSD License"
+license = "BSD-3-Clause"
+audited_version = "1.5.1"
+evidence = "https://github.com/nucleic/kiwi"
+source = "license file in the kiwisolver 1.5.1 wheel"
+
+[reviewed."matplotlib"]
+declared = "License :: OSI Approved :: Python Software Foundation License"
+license = "LicenseRef-Matplotlib (PSF-based)"
+audited_version = "3.11.2"
+evidence = "https://github.com/matplotlib/matplotlib"
+source = "license file in the matplotlib 3.11.2 wheel"
+bundled = [
+    "FreeType: FTL OR GPL-2.0-or-later",
+    "Last Resort HE font: OFL-1.1",
+    "STIX fonts: OFL-1.1",
+]
+
+[reviewed."numpy"]
+declared = "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+license = "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+audited_version = "2.5.4"
+evidence = "https://github.com/numpy/numpy"
+source = "license file in the numpy 2.5.4 wheel"
+bundled = [
+    "GCC runtime: GPL-3.0-or-later WITH GCC-exception-3.1",
+    "Microsoft Visual C++ runtime msvcp140.dll: LicenseRef-Microsoft-VC-Redistributable",
+]
+
+[reviewed."packaging"]
+declared = "Apache-2.0 OR BSD-2-Clause"
+license = "Apache-2.0 OR BSD-2-Clause"
+audited_version = "26.4"
+evidence = "https://pypi.org/project/packaging/26.4/"
+source = "license file in the packaging 26.4 wheel"
+
+[reviewed."pillow"]
+declared = "MIT-CMU"
+license = "MIT-CMU"
+audited_version = "12.3.0"
+evidence = "https://github.com/python-pillow/Pillow"
+source = "license file in the pillow 12.3.0 wheel"
+bundled = [
+    "FreeType: FTL OR GPL-2.0-or-later",
+]
+
+[reviewed."pyparsing"]
+declared = "MIT"
+license = "MIT"
+audited_version = "3.3.3"
+evidence = "https://github.com/pyparsing/pyparsing"
+source = "license file in the pyparsing 3.3.3 wheel"
+
+[reviewed."python-dateutil"]
+declared = "BSD-3-Clause"
+license = "Apache-2.0 AND BSD-3-Clause"
+audited_version = "3.0.0"
+evidence = "https://github.com/dateutil/dateutil"
+source = "license file in the python-dateutil 3.0.0 wheel"
+
+[reviewed."pyvisa"]
+declared = "License :: OSI Approved :: MIT License"
+license = "MIT"
+audited_version = "1.16.2"
+evidence = "https://github.com/pyvisa/pyvisa"
+source = "license file in the pyvisa 1.16.2 wheel"
+
+[reviewed."scipy"]
+declared = "License :: OSI Approved :: BSD License"
+license = "BSD-3-Clause"
+audited_version = "1.18.1"
+evidence = "https://github.com/scipy/scipy"
+source = "license file in the scipy 1.18.1 wheel"
+bundled = [
+    "GCC runtime: GPL-3.0-or-later WITH GCC-exception-3.1",
+]
+
+[reviewed."typing-extensions"]
+declared = "PSF-2.0"
+license = "PSF-2.0"
+audited_version = "4.16.0"
+evidence = "https://github.com/python/typing_extensions"
+source = "license file in the typing-extensions 4.16.0 wheel"
+
+[reviewed."tzdata"]
+declared = "Apache-2.0"
+license = "Apache-2.0"
+audited_version = "2026.5"
+evidence = "https://github.com/python/tzdata"
+source = "license file in the tzdata 2026.5 wheel"
